@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Responsive Registration Form</title>
+    <!-- Working Font Awesome 4 CDN link -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+
+    <!-- Outer border table to create the card box -->
+    <table border="1" align="center" cellpadding="20" cellspacing="0" width="400">
+        <tr>
+            <td>
+                <form action="#" method="post">
+                    <!-- Main layout table with border="0" (no inner boxes) -->
+                    <table border="0" cellpadding="8" cellspacing="0" width="100%">
+                        
+                        <!-- Form Title -->
+                        <tr>
+                            <td colspan="2" align="center">
+                                <h2>Responsive Registration<br>Form</h2>
+                            </td>
+                        </tr>
+
+                        <!-- Email Field -->
+                        <tr>
+                            <td colspan="2">
+                                <i class="fa fa-envelope"></i>
+                                <input type="email" name="email" placeholder="Email" size="42">
+                            </td>
+                        </tr>
+
+                        <!-- Password Field -->
+                        <tr>
+                            <td colspan="2">
+                                <i class="fa fa-lock"></i>
+                                <input type="password" name="password" placeholder="Password" size="42">
+                            </td>
+                        </tr>
+
+                        <!-- Re-type Password Field -->
+                        <tr>
+                            <td colspan="2">
+                                <i class="fa fa-lock"></i>
+                                <input type="password" name="re_password" placeholder="Re-type Password" size="42">
+                            </td>
+                        </tr>
+
+                        <!-- First Name & Last Name (Side-by-Side with clear gap between them) -->
+                        <tr>
+                            <td width="50%" align="left">
+                                <i class="fa fa-user"></i>
+                                <input type="text" name="first_name" placeholder="First Name" size="16">
+                            </td>
+                            <td width="50%" align="right">
+                                <i class="fa fa-user"></i>
+                                <input type="text" name="last_name" placeholder="Last Name" size="16">
+                            </td>
+                        </tr>
+
+                        <!-- Gender Radio Buttons -->
+                        <tr>
+                            <td colspan="2">
+                                <input type="radio" id="male" name="gender" value="male">
+                                <label for="male">Male</label>
+                                &nbsp;&nbsp;&nbsp;
+                                <input type="radio" id="female" name="gender" value="female">
+                                <label for="female">Female</label>
+                            </td>
+                        </tr>
+
+                        <!-- Country Dropdown -->
+                        <tr>
+                            <td colspan="2">
+                                <select name="country">
+                                    <option value="">Select a country</option>
+                                    <option value="india">India</option>
+                                    <option value="usa">USA</option>
+                                    <option value="uk">UK</option>
+                                </select>
+                            </td>
+                        </tr>
+
+                        <!-- Checkboxes -->
+                        <tr>
+                            <td colspan="2">
+                                <input type="checkbox" id="terms" name="terms">
+                                <label for="terms">I agree with terms and conditions</label>
+                                <br><br>
+                                <input type="checkbox" id="newsletter" name="newsletter">
+                                <label for="newsletter">I want to receive the newsletter</label>
+                            </td>
+                        </tr>
+
+                        <!-- Register Button -->
+                        <tr>
+                            <td colspan="2" align="center">
+                                <button type="submit">
+                                    <font size="3">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Register&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</font>
+                                </button>
+                            </td>
+                        </tr>
+
+                    </table>
+                </form>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
